@@ -55,22 +55,15 @@ mount --mkdir /dev/nvme0n1p1 /mnt/boot
 
 ### 2. Grab the repo and run the installer
 
-The repo is currently **private**. On the live ISO, either clone with `gh`, or
-copy the repo folder onto a USB stick and run `install.sh` from it. Easiest is
-to authenticate once:
+On the live ISO, clone the repo and run the installer:
 
 ```bash
-nix-shell -p git gh --run '
-  gh auth login --hostname github.com --git-protocol https --web
-  git clone https://github.com/Futuxe/nixos-config.git /tmp/nixos-config
-  bash /tmp/nixos-config/install.sh
-'
+nix-shell -p git --run 'git clone https://github.com/Futuxe/nixos-config.git /tmp/nixos-config && bash /tmp/nixos-config/install.sh'
 ```
 
-Already have the repo on a USB stick? Mount it and run `sudo bash /path/to/nixos-config/install.sh` from inside a `nix-shell -p git --run '...'` shell (NixOS needs internet to fetch packages either way).
-
-> If the repo is made public, the whole thing is simply:
-> `nix-shell -p git --run 'git clone https://github.com/Futuxe/nixos-config.git /tmp/nixos-config && bash /tmp/nixos-config/install.sh'`
+Already have the repo on a USB stick? Mount it and run
+`sudo bash /path/to/nixos-config/install.sh` from inside a `nix-shell -p git --run '...'`
+shell (NixOS needs internet to fetch packages either way).
 
 `install.sh` does everything in one go:
 
