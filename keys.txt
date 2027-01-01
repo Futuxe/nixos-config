@@ -1,0 +1,28 @@
+RJ / HYPRLAND                         Super = Windows key     q = exit help
+
+Super alone or Super+Space   Launcher
+Super+F1                     This guide
+Super+T / W / E / C / B      Kitty / Helium / Thunar / VS Code / Moonlight
+Super+Q / F / Alt+Space      Close / fullscreen / toggle floating
+Super+arrows                 Focus window
+Super+Shift+arrows           Move window
+Super+left/right drag        Move / resize
+Super+P                      Pin floating window across workspaces
+Super+1..0                   Workspace 1..10
+Super+Alt+number             Send window and follow
+Super+Shift+number           Send window and stay
+Super+mouse wheel            Previous / next workspace
+Super+S / Super+Alt+S        Toggle special workspace / send window there
+Super+V / Super+Alt+V        Clipboard history / remove clipboard entries
+Print / Super+Shift+S        Screenshot / select region
+Super+Shift+C                Pick colour
+Ctrl+Alt+R / Super+Alt+R     Record / record with audio (repeat to stop)
+Ctrl+Alt+V                   Audio mixer
+Ctrl+Alt+C                   Clear notifications
+Super+L / Ctrl+Alt+Delete    Lock / session menu
+
+Kitty: Ctrl+Shift+C/V copy/paste, Ctrl+Shift+T new tab, Ctrl+C interrupt
+Helium: Ctrl+L address, Ctrl+T new tab, Ctrl+Shift+T restore, Ctrl+W close
+Moonlight desktop client: Ctrl+Alt+Shift + Q disconnect, F fullscreen,
+                         Z toggle mouse/keyboard capture
+Host: https://localhost:47990     Tailscale address: tailscale ip -4

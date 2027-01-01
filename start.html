@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Home</title>
+<style>
+body{background:#131317;color:#e5e1e7;display:grid;place-items:center;min-height:100vh;margin:0;font:18px Rubik,sans-serif;text-align:center}
+time{font-size:clamp(5rem,15vw,10rem);font-weight:300;color:#c2c1ff;font-variant-numeric:tabular-nums}
+p{color:#f5b2e0;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+input{box-sizing:border-box;width:min(85vw,540px);margin:2rem 0;padding:1.15rem 2rem;border:0;border-radius:3rem;background:#2a292e;color:inherit;font:inherit;outline-color:#c2c1ff}
+a{color:#c6c4e0;text-decoration:none;margin:.6rem;display:inline-block}a:hover{color:#f5b2e0}
+</style>
+<main><time></time><p></p>
+<form action="https://duckduckgo.com/"><input autofocus name="q" placeholder="Search DuckDuckGo" aria-label="Search"></form>
+<nav><a href="https://github.com/">GitHub</a><a href="https://search.nixos.org/packages">NixOS</a><a href="https://localhost:47990/">Sunshine</a><a href="https://login.tailscale.com/admin/machines">Tailscale</a></nav></main>
+<script>
+function tick(){const d=new Date();document.querySelector('time').textContent=d.toTimeString().slice(0,5);document.querySelector('p').textContent=d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
+tick();setInterval(tick,1000)
+</script>

@@ -1,0 +1,7 @@
+result
+result-*
+*.backup
+*.bak
+*.bak-*
+*.before-*
+.direnv/
