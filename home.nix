@@ -266,7 +266,7 @@ in
   };
 
   home.file = {
-    "Pictures/Wallpapers/caelestia.webp".source = ./wallpapers/caelestia.webp;
+    "Pictures/Wallpapers" = { source = ./wallpapers; recursive = true; };
     "Desktop/START-HERE.md".source = ./GUIDE.md;
   };
 
