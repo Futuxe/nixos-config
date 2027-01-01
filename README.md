@@ -19,7 +19,7 @@ wallpapers, SDDM login theme and the Neovim (LazyVim) configuration.
 | `helium.nix` | Package definition for the Helium browser |
 | `caelestia/` | Caelestia/Hyprland Lua config, btop, fastfetch, starship |
 | `rj-login/` | SDDM login theme |
-| `wallpapers/` | Desktop wallpapers |
+| `wallpapers/` | All desktop wallpapers, linked into `~/Pictures/Wallpapers` |
 | `nvim/` | Neovim config (LazyVim) |
 | `kitty.conf` | Kitty terminal config (linked by Home Manager) |
 | `keys.txt` | Hyprland keybind cheat sheet |
